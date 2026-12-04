@@ -17,4 +17,4 @@ BYST는 사주를 바탕으로 타고난 성향과 현재 시기에 더 쉽게 �
 
 ## 문의
 
-- 이메일: [64bitcorp.dev@gmail.com](mailto:64bitcorp.dev@gmail.com)
+- 이메일: [hello@64bit.co.kr](mailto:hello@64bit.co.kr)

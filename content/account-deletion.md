@@ -16,7 +16,7 @@ BYST(사주코드) 앱의 운영자 64비트(주)는 회원이 언제든지 계�
 
 앱을 지웠거나 로그인할 수 없다면 아래 주소로 요청해 주세요.
 
-- 받는 주소: [64bitcorp.dev@gmail.com](mailto:64bitcorp.dev@gmail.com?subject=BYST%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD)
+- 받는 주소: [hello@64bit.co.kr](mailto:hello@64bit.co.kr?subject=BYST%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD)
 - 제목: BYST 계정 삭제 요청
 - 적어 주실 내용: 로그인에 사용한 방법(Google·Apple·네이버·카카오)과 그 계정의 이메일 주소
 

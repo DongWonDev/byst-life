@@ -53,7 +53,7 @@ TEMPLATE = """<!DOCTYPE html>
 <footer class="site-footer">
   <p>64비트(주) · 대표자 이동원</p>
   <p>인천광역시 영종구 영종대로162번길 20, 305호 F06 (운서동, 스타힐스빌딩)</p>
-  <p>문의 <a href="mailto:64bitcorp.dev@gmail.com">64bitcorp.dev@gmail.com</a></p>
+  <p>문의 <a href="mailto:hello@64bit.co.kr">hello@64bit.co.kr</a></p>
   <p>© 64BIT Corp.</p>
 </footer>
 </body>
