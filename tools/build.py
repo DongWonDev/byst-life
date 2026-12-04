@@ -63,6 +63,10 @@ TEMPLATE = """<!DOCTYPE html>
 
 def render(source: str, out_dir: str, title: str) -> None:
     text = (ROOT / "content" / source).read_text(encoding="utf-8")
+    # The legal documents carry an internal "> 상태: ..." note; keep it off the site.
+    text = "\n".join(
+        line for line in text.splitlines() if not line.startswith("> 상태:")
+    )
     body = markdown.markdown(text, extensions=["tables", "sane_lists"])
     # Wrap tables so wide ones scroll on phones instead of breaking the layout.
     body = body.replace("<table>", '<div class="table-wrap"><table>').replace(
