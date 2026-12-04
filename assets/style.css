@@ -1,0 +1,102 @@
+:root {
+  --cream: #fcf8ee;
+  --cream-deep: #eadcbc;
+  --navy: #17336b;
+  --accent: #d9472b;
+  --text: #22252b;
+  --muted: #5f6570;
+  --line: #e6dcc6;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard",
+    "Noto Sans KR", "Malgun Gothic", sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+a { color: var(--navy); }
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 20px;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--navy);
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+}
+
+.site-header nav { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 14px; }
+.site-header nav a { color: var(--muted); text-decoration: none; }
+.site-header nav a:hover,
+.site-header nav a[aria-current="page"] { color: var(--navy); font-weight: 700; }
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 28px 20px 48px;
+}
+
+h1 { color: var(--navy); font-size: 28px; line-height: 1.35; margin: 8px 0 16px; }
+h2 {
+  color: var(--navy);
+  font-size: 20px;
+  margin: 36px 0 10px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+blockquote {
+  margin: 0 0 24px;
+  padding: 10px 16px;
+  background: #fff;
+  border-left: 4px solid var(--cream-deep);
+  color: var(--muted);
+  font-size: 14px;
+}
+blockquote p { margin: 0; }
+
+ol, ul { padding-left: 1.4em; }
+li { margin: 4px 0; }
+
+.table-wrap { overflow-x: auto; margin: 12px 0 20px; }
+table { border-collapse: collapse; width: 100%; background: #fff; font-size: 14px; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: #f4ecd9; color: var(--navy); }
+
+.home h1 { font-size: 32px; }
+.home h1 + p { font-size: 19px; color: var(--accent); font-weight: 700; margin-top: -4px; }
+
+.site-footer {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 20px 20px 40px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.site-footer p { margin: 2px 0; }
